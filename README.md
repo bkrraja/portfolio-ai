@@ -17,3 +17,7 @@ Local learning demos use a user-provided Gemini API key held in memory. Never co
 Starter implementation; build and live API tests pending. Career dates omitted pending confirmation.
 
 [LinkedIn](https://www.linkedin.com/in/karthick-raja-baskar/)
+
+## Live portfolio
+
+[Visit the portfolio website](https://karthickrajabaskar.vercel.app/)
